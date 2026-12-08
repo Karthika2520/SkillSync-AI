@@ -21,7 +21,7 @@ import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
 public class SecurityConfig {
 
     // Read frontend URL from environment variable
-    @Value("${CORS_ALLOWED_ORIGIN:http://localhost:5173}")
+   @Value("${CORS_ALLOWED_ORIGIN:https://skill-sync-ai-pearl.vercel.app}")
     private String allowedOrigin;
 
     @Bean
